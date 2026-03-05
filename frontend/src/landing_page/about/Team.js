@@ -13,7 +13,7 @@ function Team() {
       >
         <div className="col-6 p-4 text-center">
           <img
-            src="media/images/pic prasad.jpg"
+            src="media/images/passport deloitte.png"
             style={{ borderRadius: "50%", width: "50%" }}
           />
           <h4 className="mt-3 mb-4">Prasad Shevane</h4>
